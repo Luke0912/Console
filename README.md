@@ -130,3 +130,4 @@ document-simplifier/
 
 MIT
 # Console
+# Console
