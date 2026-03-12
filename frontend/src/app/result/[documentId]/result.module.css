@@ -1,0 +1,314 @@
+.page {
+    min-height: 100vh;
+}
+
+.loading,
+.processing,
+.errorPage {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 24px;
+}
+
+.processing h2,
+.errorPage h2 {
+    margin-top: 8px;
+}
+
+.processing p,
+.errorPage p {
+    color: var(--text-muted);
+    max-width: 400px;
+}
+
+.errorPage svg {
+    color: var(--warning);
+}
+
+.refundNote {
+    color: var(--success);
+    font-size: 0.875rem;
+}
+
+.progressSteps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-muted);
+}
+
+.step.complete {
+    color: var(--success);
+}
+
+.step.active {
+    color: var(--primary-light);
+}
+
+/* Navigation */
+.nav {
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--gray-800);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.navLinks {
+    display: flex;
+    gap: 12px;
+}
+
+/* Main Content */
+.main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.docBadge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: var(--gradient-primary);
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+    word-break: break-all;
+}
+
+.date {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+}
+
+.section h2 svg {
+    color: var(--primary-light);
+}
+
+.summaryCard,
+.explanationCard {
+    background: var(--bg-card);
+    border: 1px solid var(--gray-800);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.summaryCard p,
+.explanationCard p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.hindiExplain {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--gray-800);
+}
+
+/* Risks */
+.risksGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.riskCard {
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    border-left: 4px solid;
+}
+
+.riskCard.critical {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: var(--danger);
+}
+
+.riskCard.warning {
+    background: rgba(245, 158, 11, 0.1);
+    border-color: var(--warning);
+}
+
+.riskCard.info {
+    background: rgba(59, 130, 246, 0.1);
+    border-color: var(--info);
+}
+
+.riskHeader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.riskCard.critical .riskHeader svg {
+    color: var(--danger);
+}
+
+.riskCard.warning .riskHeader svg {
+    color: var(--warning);
+}
+
+.riskCard.info .riskHeader svg {
+    color: var(--info);
+}
+
+.riskTitle {
+    font-weight: 600;
+    flex: 1;
+}
+
+.riskBadge {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.riskCard p {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+}
+
+/* Key Points */
+.keyPointsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.keyPointCard {
+    background: var(--bg-card);
+    border: 1px solid var(--gray-800);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+}
+
+.keyPointHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.keyPointTitle {
+    font-weight: 600;
+    flex: 1;
+}
+
+.importanceBadge {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 9999px;
+}
+
+.importanceBadge.high {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--danger);
+}
+
+.importanceBadge.medium {
+    background: rgba(245, 158, 11, 0.2);
+    color: var(--warning);
+}
+
+.importanceBadge.low {
+    background: rgba(107, 114, 128, 0.2);
+    color: var(--text-muted);
+}
+
+.keyPointCard p {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+}
+
+/* Two Columns */
+.twoColumns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.listCard {
+    background: var(--bg-card);
+    border: 1px solid var(--gray-800);
+    border-radius: var(--radius-lg);
+    padding: 8px;
+}
+
+.listItem {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    border-bottom: 1px solid var(--gray-800);
+}
+
+.listItem:last-child {
+    border-bottom: none;
+}
+
+.listItem strong {
+    color: var(--text-primary);
+}
+
+.listItem span {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .twoColumns {
+        grid-template-columns: 1fr;
+    }
+}
